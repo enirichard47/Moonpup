@@ -1,0 +1,114 @@
+“Build a complete front-end website for a meme coin project using React + Tailwind CSS, inspired by top meme coin sites like Floki.com. It should be fun, energetic, professional, meme-themed, and fully responsive. The theme should include bouncing animations, meme-style fonts, interactive elements, and rich visuals.
+
+The project must include these 10 sections:
+
+🔥 1. Hero Section
+Meme coin logo (placeholder image)
+
+Bold, catchy headline (e.g., “The Most Legendary Meme on the Blockchain!”)
+
+Animated mascot
+
+Call-to-action buttons: “Buy Now”, “View Chart”
+
+Live countdown to launch (using Framer Motion or React Timer)
+
+💡 2. About
+Short and witty project story
+
+Mission in a humorous tone
+
+Callout for meme lovers and degens
+
+💰 3. Tokenomics
+Pie chart showing: Total Supply, Liquidity, Burns, Dev Wallet
+
+Use animated SVG or React chart libraries
+
+Include token contract address
+
+🚀 4. Roadmap
+4 phases with meme icons or emojis
+
+Each phase shows deliverables (e.g., Launch, CEX listing, NFT release)
+
+Add motion transitions or scrolling reveal
+
+🤝 5. Community
+X (Twitter), Telegram, Discord buttons
+
+Meme gallery to promote user-generated memes
+
+Invite message like: “Become a Meme Lord”
+
+❓ 6. FAQs
+Accordion toggle design
+
+4–6 common questions (like “Is this a joke?”)
+
+Fun and reassuring answers
+
+🎭 7. Meme Visuals
+Meme carousel or grid
+
+Include placeholder images and animations
+
+GIF-friendly (Giphy or Tenor API)
+
+🧑‍🚀 8. Team / Disclaimer
+Meme character avatars (e.g., “Elon Pup”, “Shiba Chad”)
+
+Roles with funny titles (e.g., “Chief Meme Officer”)
+
+Include a humorous disclaimer (e.g., “Not Financial Advice. Only for Giggles.”)
+
+💸 9. How to Buy / Launch
+Instructions on how to buy on Uniswap (steps + MetaMask setup)
+
+“Buy Now” button with link placeholder
+
+Contract address and copy icon
+
+🧢 10. Merch / NFTs
+Grid of meme NFTs or merch mockups
+
+Call to action to “Mint Now” or “Shop Merch”
+
+Integrate any NFT placeholder gallery
+
+General Requirements:
+
+Use Tailwind CSS for styling
+
+Use Framer Motion for animations
+
+Import Heroicons or lucide-react for icons
+
+Use a meme-style font like Press Start 2P or Comic Neue
+
+Global countdown timer to launch
+
+Sticky navbar with scroll-to-section links
+
+Footer with copyright, social links, and rug disclaimer
+
+Folder Structure:
+
+components/: separate components (Hero, About, Tokenomics, etc.)
+
+assets/: placeholder logos, gifs, etc.
+
+App.js: main layout
+
+app.css: include Tailwind directives and meme font import
+
+Extra Additions:
+
+Optional: Live DEXTools widget embed
+
+Optional: Smart contract audit badge placeholder
+
+Optional: Meme voting feature (upvote/downvote memes)
+
+Make it visually amazing, crypto-native, mobile-first, and feel like a top meme project ready to launch to the moon 🚀🐸🐶.
+
